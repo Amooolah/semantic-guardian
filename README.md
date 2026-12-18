@@ -53,3 +53,35 @@ Clone the repository:
 
 ```bash
 git clone YOUR_GITHUB_REPOSITORY_URL
+
+## Application Screenshots
+
+### Main Interface
+![Main Interface](screenshots/Main%20Interface.jpg)
+
+### Data Validation Rules
+![Data Validation Rules](screenshots/Data%20Validation%20Rules.jpg)
+
+### Uploaded Dataset Preview
+![Uploaded Dataset Preview](screenshots/Uploaded%20Dataset%20Preview.jpg)
+
+### Data Quality Score
+![Data Quality Score](screenshots/Data%20Quality%20Score.jpg)
+
+### Data Quality Report
+![Data Quality Report](screenshots/Data%20Quality%20Report.jpg)
+
+### Data Quality Overview
+![Data Quality Overview](screenshots/Data%20Quality%20Overview.jpg)
+
+### Record-Level Risk Assessment
+![Record-Level Risk Assessment](screenshots/Record-Level%20Risk%20Assessment.jpg)
+
+### Severity Distribution
+![Severity Distribution](screenshots/Severity%20Distribution.jpg)
+
+### Executive Summary
+![Executive Summary](screenshots/Executive%20Summary%20and%20Data%20Quality%20Summary.jpg)
+
+### Recommendations
+![Recommendations](screenshots/dations%20and%20Machine%20Learning%20Recommendations%20.jpg)
