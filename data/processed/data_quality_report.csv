@@ -1,0 +1,13 @@
+row_number,record_id,rule_issues,ml_status,final_status
+1,S001,0,Normal,Normal
+2,S002,0,Normal,Normal
+3,S003,1,Anomaly,Needs Review
+4,S004,1,Normal,Needs Review
+5,S005,1,Normal,Needs Review
+6,S006,0,Normal,Normal
+7,S007,0,Anomaly,Needs Review
+8,S008,0,Normal,Normal
+9,S009,0,Normal,Normal
+10,S010,0,Normal,Normal
+11,S004,1,Normal,Needs Review
+12,S011,1,Normal,Needs Review

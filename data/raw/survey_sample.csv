@@ -1,0 +1,14 @@
+
+record_id,age,years_experience,education_level,employment_status
+S001,25,3,Bachelor,Employed
+S002,30,8,Master,Employed
+S003,18,20,High School,Employed
+S004,22,2,Bachelor,Employed
+S005,27,,Bachelor,Employed
+S006,35,12,Master,Employed
+S007,40,15,Bachelor,Employed
+S008,24,1,Diploma,Employed
+S009,29,7,Master,Employed
+S010,32,10,Bachelor,Employed
+S004,22,2,Bachelor,Employed
+S011,21,15,High School,Employed
