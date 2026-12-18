@@ -69,7 +69,7 @@ git clone https://github.com/Amooolah/semantic-guardian.git
 ![Data Quality Score](screenshots/Data%20Quality%20Score.jpg)
 
 ### Data Quality Overview
-![Data Quality Overview](screenshots/Data%20Quality%20Overview.jpg)
+![Data Quality Overview](https://raw.githubusercontent.com/Amooolah/semantic-guardian/main/screenshots/Data%20Quality%20Overview.jpg)
 
 ### Data Quality Report
 ![Data Quality Report](screenshots/Data%20Quality%20Report.jpg)
