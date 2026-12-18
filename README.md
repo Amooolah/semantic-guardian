@@ -57,7 +57,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ## Application Screenshots
 
 ### Main Interface
-![Main Interface](screenshots/Main%20Interface.jpg)
+![Main Interface](./screenshots/Main%20Interface.jpg)
 
 ### Data Validation Rules
 ![Data Validation Rules](screenshots/Data%20Validation%20Rules.jpg)
