@@ -72,7 +72,7 @@ git clone YOUR_GITHUB_REPOSITORY_URL
 ![Data Quality Report](screenshots/Data%20Quality%20Report.jpg)
 
 ### Data Quality Overview
-![Data Quality Overview](screenshots/Data%20Quality%20Overview.jpg)
+!<img src="screenshots/Data%20Quality%20Overview.jpg" alt="Data Quality Overview" width="800">
 
 ### Record-Level Risk Assessment
 ![Record-Level Risk Assessment](screenshots/Record-Level%20Risk%20Assessment.jpg)

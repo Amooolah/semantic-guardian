@@ -17,3 +17,6 @@ test_duplicates.csv
 # Operating System
 .DS_Store
 Thumbs.db
+
+# Generated Excel Reports
+data/raw/*.xlsx
