@@ -49,10 +49,12 @@ The dataset does not contain real personal records or official organizational da
 
 ## Installation
 
-Clone the repository:
-
-```bash
 git clone https://github.com/Amooolah/semantic-guardian.git
 cd semantic-guardian
+
+python -m venv venv
+venv\Scripts\activate
+
 pip install -r requirements.txt
+
 streamlit run app.py
