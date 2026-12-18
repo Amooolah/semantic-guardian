@@ -4,6 +4,12 @@
 ## Project Overview
 Semantic Guardian is an intelligent data quality assessment system designed to identify data issues and detect unusual patterns using automated validation rules and Machine Learning.
 
+## Live Demo
+
+Try Semantic Guardian online:
+
+[Launch Semantic Guardian](https://semantic-guardian-bo9u5wpzvahdathn5ussu6.streamlit.app/)
+
 ## The Problem
 Poor data quality can affect the reliability of analysis and decision-making.
 
@@ -53,6 +59,7 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/Amooolah/semantic-guardian.git
+cd semantic-guardian
 
 ## Application Screenshots
 
